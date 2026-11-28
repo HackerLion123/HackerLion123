@@ -103,7 +103,7 @@ Mepco Schlenk Engineering College *(2015 - 2019)*
 
 🔹 **4+ years** in Retail Domain expertise across store operations, supply chain, and merchandising
 
-🔹 **6+ years** combined professional experience from intern to Senior Data Scientist
+🔹 **8+ years** combined professional experience from intern to Senior Data Scientist
 
 🔹 **Multiple domains:** Retail, Clinical Trials, Analytics Products
 
