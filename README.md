@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-I'm a **Senior Data Scientist** at **Target** who loves turning messy data into clean insights (and occasionally turning coffee into code ☕). I specialize in **Retail Analytics**, **Time Series Forecasting**, and building **ML solutions** that actually work in production.
+I'm a **Senior AI Engineer** at **Grundfos** who loves turning messy data into clean insights. I specialize in **Retail Analytics**, **Time Series Forecasting**, AI agents and building **ML solutions** that actually work in production.
 
 When I'm not optimizing planograms or training models, you can find me analyzing stock charts, building my dream PC rig, or re-watching *Silicon Valley*
 
@@ -31,6 +31,9 @@ When I'm not optimizing planograms or training models, you can find me analyzing
 ---
 
 ## ⚔️ Experience
+
+### Grundfos
+**Senior AI Engineer** *(Apr 2025 - Present)*
 
 ### 🎯 Target Corporation
 **Senior Data Scientist** *(Mar 2025 - Present)*
